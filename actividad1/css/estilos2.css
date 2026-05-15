@@ -1,0 +1,38 @@
+@font-face {
+    font-family: 'MiFuente';
+    src: url('https://fonts.gstatic.com/s/audiowide/v20/l7gdbjpo0cum0ckerWCtkQXPExpQA58.woff2') format('woff2');
+}
+
+body {
+    background-color: #1a1a2e;
+    font-family: sans-serif;
+    margin: 10px;
+    color: #eaeaea;
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: 300%;
+    font-family: 'Audiowide', sans-serif;
+    color: #e94560;
+}
+
+h2 {
+    font-family: 'MiFuente', sans-serif;
+    color: #0f3460;
+    background-color: #e94560;
+    padding: 5px 10px;
+}
+
+p {
+    text-indent: 2em;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+img {
+    float: left;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
